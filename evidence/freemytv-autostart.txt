@@ -1,0 +1,10 @@
+<<<TIZ0WN freemytv-autostart-activate-a0358858 start uptime=693 uid=0
+# CODEX_FREEMYTV_AUTOSTART
+if [ -f "$D/freemytv-start" ]; then
+ sh -c "$(cat "$D/freemytv-start")" </dev/null >/dev/null 2>&1 &
+fi
+exit 0
+197be030b1ee7bb18e9b73143113a079faece80d93a6462f6a358c74b9410dfb  /opt/usr/share/tvroot/boot
+0a3f818fcd26d3e2c2d3658d3b394b39f62503b1fe975f5424cd20ed7b5c94c8  /opt/usr/share/tvroot/boot.before-freemytv
+<<<TIZ0WN freemytv-autostart-activate-a0358858 end rc=0
+rc=0 utc=2026-11-08T20:07:41Z

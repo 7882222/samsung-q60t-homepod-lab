@@ -1,0 +1,7 @@
+<<<TIZ0WN cold-boot-check-33ac0c0b start uptime=38 uid=0
+uid=0(root) gid=0(root) context="_"
+<BOOT_ID_REDACTED>
+1970-01-01T00:00:01Z uptime=1 uid=0 label=_ account-absent
+3
+<<<TIZ0WN cold-boot-check-33ac0c0b end rc=0
+rc=0 utc=2026-11-08T19:56:46Z

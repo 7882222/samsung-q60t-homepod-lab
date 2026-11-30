@@ -1,0 +1,7 @@
+<<<TIZ0WN home-route-apply-f396ab99 start uptime=173 uid=0
+persist
+package:FreeMyTVio.FreeMyTV|entry_point:smarthub_key
+FreeMyTVio.FreeMyTV|partial|
+817abea2dd274f2ab4ab08eff041d32280673a062c062220d3be96f467cc5165  /opt/usr/share/tvroot/home-recovery/app-context.db
+<<<TIZ0WN home-route-apply-f396ab99 end rc=0
+rc=0 utc=2026-11-08T20:31:50Z

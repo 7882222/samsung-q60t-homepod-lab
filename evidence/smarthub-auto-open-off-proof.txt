@@ -1,0 +1,4 @@
+<<<TIZ0WN smarthub-auto-open-off-33582735 start uptime=208 uid=0
+db/menu/smart_hub/ontvsetting/auto_start, value = 0 (Int32)
+<<<TIZ0WN smarthub-auto-open-off-33582735 end rc=0
+rc=0 utc=2026-11-08T20:32:25Z

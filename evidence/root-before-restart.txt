@@ -1,0 +1,7 @@
+<<<TIZ0WN verify-root start uptime=18084 uid=0
+uid=0(root) gid=0(root) context="System::Privileged"
+<BOOT_ID_REDACTED>
+System::Privileged<<<TIZ0WN verify-root end rc=0
+rc=0 utc=2026-11-08T19:54:36Z
+cat: /opt/usr/share/tvroot/boot-marker: No such file or directory
+3
