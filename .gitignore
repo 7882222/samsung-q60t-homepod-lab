@@ -1,0 +1,14 @@
+bin/
+obj/
+out/
+*.dll
+*.wgt
+*.bin
+*.pcm
+*.log
+.env
+*.p12
+*.pem
+*.key
+*token*
+.DS_Store
